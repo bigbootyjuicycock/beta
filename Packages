@@ -1,0 +1,32 @@
+Package: com.vizh.pixelization.legacy
+Version: 1.2.0-ios5-10-4+debug
+Architecture: iphoneos-arm
+Maintainer: Vizh
+Installed-Size: 1188
+Depends: mobilesubstrate, preferenceloader, firmware (>= 5.0), firmware (<< 11.0)
+Filename: debs/com.vizh.pixelization.legacy_1.2.0-ios5-10-4+debug_iphoneos-arm.deb
+Size: 268870
+MD5sum: 0e56dfb71b7417201bf66584286b56d5
+SHA1: 0cc058fe6fd8d6c1b18abdf3a9b7f3e4303baf53
+SHA256: 4070baa054fb55499fac377a1eadb19762791b3b8fc72014983d672f9c72f5cd
+Section: Tweaks
+Description: just pixelization.
+Author: Vizh
+Name: Pixelization Legacy
+
+Package: com.vizh.pixelization.nextgen
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: Vizh
+Installed-Size: 1216
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0), firmware (<< 17.0)
+Filename: debs/com.vizh.pixelization.nextgen_1.2.0_iphoneos-arm64.deb
+Size: 245432
+MD5sum: 0e0df28dd83664455a20e5e37b66f635
+SHA1: aae4f9d4165e8e95ae61749fef611809f54a5d62
+SHA256: 6b230061d8201da0218736e19992220d6d40c92564b5c58005daa88e0d97b32c
+Section: Tweaks
+Description: just pixelization.
+Author: Vizh
+Name: Pixelization Next-gen
+
