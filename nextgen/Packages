@@ -1,0 +1,54 @@
+Package: com.hariboo.ng.diyurin4mation
+Version: 1.0-3
+Architecture: iphoneos-arm64
+Maintainer: Hariboo Nguyễn
+Installed-Size: 404
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Conflicts: com.oceandev.diyurin4mation
+Replaces: com.oceandev.diyurin4mation
+Filename: debs/com.hariboo.ng.diyurin4mation_1.0-3_iphoneos-arm64.deb
+Size: 39844
+MD5sum: 4a3c805a62ebea49539f0a690b9db23b
+SHA1: eaf3b21df556c8a06913bad95e68a8bce72dbca2
+SHA256: 910d3473e6d69fc3b6d1f47b20592cac8171fec237db0a40788535ecdba95973
+Section: Tweaks
+Homepage: https://example.com
+Description: My dick is a Nazi because it always salutes everyone at a 45-degree angle.
+Author: Hariboo Nguyễn
+Name: DIY ur in4mation (Rootless · iOS 14.0-18.3.1)
+
+Package: com.hariboo.ng.diyurin4mation
+Version: 1.0-3
+Architecture: iphoneos-arm
+Maintainer: Hariboo Nguyễn
+Installed-Size: 380
+Depends: firmware (>= 12.0), firmware (<< 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.oceandev.diyurin4mation
+Replaces: com.oceandev.diyurin4mation
+Filename: debs/com.hariboo.ng.diyurin4mation_1.0-3_iphoneos-arm.deb
+Size: 39766
+MD5sum: dded724c0b34dd2aa7bcacbf5b12463b
+SHA1: ba874e5d22e56cf71c4015a8196ed2e6219eb43c
+SHA256: d435a1cb0e33ef0d0b37aa91c71f1cfd133a2f27f5c154dad2635b6867b0ea0c
+Section: Tweaks
+Homepage: https://example.com
+Description: My dick is a Nazi because it always salutes everyone at a 45-degree angle.
+Author: Hariboo Nguyễn
+Name: DIY ur in4mation (Rootful · iOS 12-14)
+
+Package: com.vizh.pixelization
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: Vizh
+Installed-Size: 1216
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0), firmware (<< 17.0)
+Filename: debs/com.vizh.pixelization_1.2.0_iphoneos-arm64.deb
+Size: 245470
+MD5sum: 03ef6efbd056e2737c994cf79af720c6
+SHA1: 5f6e05e7dd6d0a2a0e4f39495df064f12d99741a
+SHA256: d3e61cdd9bb7c1b3c2821f3bdc83c32848e4cba835f090f1c4bc74447240ab3c
+Section: Tweaks
+Description: just a pixelization.
+Author: Vizh
+Name: Pixelization
+
